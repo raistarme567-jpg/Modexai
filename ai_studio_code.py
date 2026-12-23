@@ -14,7 +14,7 @@ Render Setup:
   Start Command:  python bot.py
 
 Required / Optional Environment Variables:
-  TELEGRAM_BOT_TOKEN="9197160645:AAFuluiyYrzLLeAQeXvx1Yf_-dwukLShxXk"
+  TELEGRAM_BOT_TOKEN="TELEGRAM_BOT_TOKEN"
   GEMINI_API_KEY="GEMINI_API_KEY"
   GEMINI_MODEL="gemini-2.5-flash"
   CHANNEL_CHAT_ID="@modeXai580"          # or -1001234567890
@@ -118,7 +118,7 @@ def _env_port(name: str, default: int = 10000) -> int:
 # ---------------------------------------------------------------------------
 # Configuration (reads from env vars with editable safe demo placeholders)
 # ---------------------------------------------------------------------------
-DEMO_TELEGRAM_TOKEN = "9197160645:AAFuluiyYrzLLeAQeXvx1Yf_-dwukLShxXk"
+DEMO_TELEGRAM_TOKEN = "DEMO_TELEGRAM_TOKEN"
 DEMO_GEMINI_API_KEY = "DEMO_GEMINI_API_KEY"
 
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", DEMO_TELEGRAM_TOKEN).strip()
