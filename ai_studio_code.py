@@ -314,7 +314,7 @@ REF_ARG_PATTERN = re.compile(r"^ref_(\d+)$")
 VERIFIED_MEMBER_STATUSES = {
     ChatMemberStatus.MEMBER,
     ChatMemberStatus.ADMINISTRATOR,
-    ChatMemberStatus.CREATOR,
+    ChatMemberStatus.OWNER,
 }
 
 # Initialize Gemini client lazily
